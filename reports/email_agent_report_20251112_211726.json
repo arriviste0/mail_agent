@@ -1,0 +1,132 @@
+{
+  "session_info": {
+    "timestamp": "2025-11-12T21:17:26.399550",
+    "total_emails": 1,
+    "quotations_detected": 0,
+    "replies_generated": 1,
+    "errors": 0
+  },
+  "emails": [
+    {
+      "email_data": {
+        "subject": "=?UTF-8?Q?Inquiry_=E2=80=93_Development_of_AI=2DPowered_Quotation_Auto?=\r\n\t=?UTF-8?Q?mation_System?=",
+        "sender": "Arnav Rangwani <arnavrangwani@gmail.com>",
+        "sender_email": "arnavrangwani@gmail.com",
+        "date": "Wed, 12 Nov 2025 21:17:06 +0530",
+        "body": "Dear Katalystx Team,\r\n\r\nI’m looking to develop an *AI automation system* for managing quotation\r\nrequests in my manufacturing business. The system should be capable of:\r\n\r\n1. *Reading incoming quotation request emails* (with text or PDF\r\nattachments).\r\n2. *Extracting key details* such as quantity, dimensions, customer name,\r\ndelivery date, and material specifications.\r\n3. *Running my existing Python-based quotation, costing, and packing\r\nscripts.*\r\n4. *Asking for any missing data through Telegram or WhatsApp* and waiting\r\nfor my input.\r\n5. *Generating the final quotation, costing sheet, and packing list in\r\nExcel format.*\r\n6. *Automatically sending the final quotation to the customer via email or\r\nTelegram.*\r\n\r\nPreferred technologies:\r\n\r\n* *Python* (for backend logic)\r\n* *LangChain / OpenAI API* for intelligent data extraction\r\n* *pdfplumber* for reading drawings\r\n* *Telegram Bot integration* for communication\r\n* *Local or cloud deployment options*\r\n\r\nPlease provide:\r\n\r\n* Estimated *timeframe and cost* for development\r\n* Whether you can provide *end-to-end setup and testing*\r\n* Any *previous experience* with AI or automation projects\r\n\r\nLooking forward to your detailed proposal.\r\n\r\nBest regards,\r\nArnav\r\n\n<div dir=\"ltr\"><div>Dear Katalystx Team,</div><div><br></div><div>I’m looking to develop an *AI automation system* for managing quotation requests in my manufacturing business. The system should be capable of:</div><br>1. *Reading incoming quotation request emails* (with text or PDF attachments).<br>2. *Extracting key details* such as quantity, dimensions, customer name, delivery date, and material specifications.<br>3. *Running my existing Python-based quotation, costing, and packing scripts.*<br>4. *Asking for any missing data through Telegram or WhatsApp* and waiting for my input.<br>5. *Generating the final quotation, costing sheet, and packing list in Excel format.*<br>6. *Automatically sending the final quotation to the customer via email or Telegram.*<br><br>Preferred technologies:<br><br>* *Python* (for backend logic)<br>* *LangChain / OpenAI API* for intelligent data extraction<br>* *pdfplumber* for reading drawings<br>* *Telegram Bot integration* for communication<br>* *Local or cloud deployment options*<br><br>Please provide:<br><br>* Estimated *timeframe and cost* for development<br>* Whether you can provide *end-to-end setup and testing*<br>* Any *previous experience* with AI or automation projects<br><br>Looking forward to your detailed proposal.<br><br><div>Best regards,</div><div>Arnav</div></div>\r\n",
+        "attachments": [],
+        "message_id": "<CAF+_1Bb+vnBEvV=C3228TncSMbcaiStAmbHMCJUS5wwS5f9jtQ@mail.gmail.com>",
+        "raw_message": "[Email Message Object - Not Serialized]"
+      },
+      "classification": {
+        "primary_classification": "quotation",
+        "all_classifications": {
+          "quotation": {
+            "is_type": true,
+            "confidence": 0.81
+          },
+          "enquiry": {
+            "is_type": true,
+            "confidence": 0.63
+          },
+          "meeting": {
+            "is_type": true,
+            "confidence": 0.32000000000000006
+          },
+          "support": {
+            "is_type": true,
+            "confidence": 0.26
+          },
+          "complaint": {
+            "is_type": true,
+            "confidence": 0.26
+          }
+        },
+        "confidence": 0.81,
+        "is_processable": true
+      },
+      "details": {
+        "email_type": "quotation",
+        "email_data": {
+          "subject": "=?UTF-8?Q?Inquiry_=E2=80=93_Development_of_AI=2DPowered_Quotation_Auto?=\r\n\t=?UTF-8?Q?mation_System?=",
+          "sender": "Arnav Rangwani <arnavrangwani@gmail.com>",
+          "sender_email": "arnavrangwani@gmail.com",
+          "date": "Wed, 12 Nov 2025 21:17:06 +0530",
+          "body": "Dear Katalystx Team,\r\n\r\nI’m looking to develop an *AI automation system* for managing quotation\r\nrequests in my manufacturing business. The system should be capable of:\r\n\r\n1. *Reading incoming quotation request emails* (with text or PDF\r\nattachments).\r\n2. *Extracting key details* such as quantity, dimensions, customer name,\r\ndelivery date, and material specifications.\r\n3. *Running my existing Python-based quotation, costing, and packing\r\nscripts.*\r\n4. *Asking for any missing data through Telegram or WhatsApp* and waiting\r\nfor my input.\r\n5. *Generating the final quotation, costing sheet, and packing list in\r\nExcel format.*\r\n6. *Automatically sending the final quotation to the customer via email or\r\nTelegram.*\r\n\r\nPreferred technologies:\r\n\r\n* *Python* (for backend logic)\r\n* *LangChain / OpenAI API* for intelligent data extraction\r\n* *pdfplumber* for reading drawings\r\n* *Telegram Bot integration* for communication\r\n* *Local or cloud deployment options*\r\n\r\nPlease provide:\r\n\r\n* Estimated *timeframe and cost* for development\r\n* Whether you can provide *end-to-end setup and testing*\r\n* Any *previous experience* with AI or automation projects\r\n\r\nLooking forward to your detailed proposal.\r\n\r\nBest regards,\r\nArnav\r\n\n<div dir=\"ltr\"><div>Dear Katalystx Team,</div><div><br></div><div>I’m looking to develop an *AI automation system* for managing quotation requests in my manufacturing business. The system should be capable of:</div><br>1. *Reading incoming quotation request emails* (with text or PDF attachments).<br>2. *Extracting key details* such as quantity, dimensions, customer name, delivery date, and material specifications.<br>3. *Running my existing Python-based quotation, costing, and packing scripts.*<br>4. *Asking for any missing data through Telegram or WhatsApp* and waiting for my input.<br>5. *Generating the final quotation, costing sheet, and packing list in Excel format.*<br>6. *Automatically sending the final quotation to the customer via email or Telegram.*<br><br>Preferred technologies:<br><br>* *Python* (for backend logic)<br>* *LangChain / OpenAI API* for intelligent data extraction<br>* *pdfplumber* for reading drawings<br>* *Telegram Bot integration* for communication<br>* *Local or cloud deployment options*<br><br>Please provide:<br><br>* Estimated *timeframe and cost* for development<br>* Whether you can provide *end-to-end setup and testing*<br>* Any *previous experience* with AI or automation projects<br><br>Looking forward to your detailed proposal.<br><br><div>Best regards,</div><div>Arnav</div></div>\r\n",
+          "attachments": [],
+          "message_id": "<CAF+_1Bb+vnBEvV=C3228TncSMbcaiStAmbHMCJUS5wwS5f9jtQ@mail.gmail.com>",
+          "raw_message": "[Email Message Object - Not Serialized]"
+        },
+        "extracted_info": {},
+        "requirements": [],
+        "deadlines": [],
+        "contact_info": {
+          "sender": "Arnav Rangwani <arnavrangwani@gmail.com>",
+          "phone": "",
+          "company": "Gmail",
+          "department": ""
+        },
+        "urgency_level": "low",
+        "estimated_value": "unknown",
+        "response_required": true,
+        "suggested_actions": [
+          "Prepare detailed quotation",
+          "Review requirements carefully",
+          "Check competitor pricing",
+          "Set realistic delivery timeline"
+        ],
+        "processing_priority": "normal"
+      },
+      "analysis": {
+        "summary": "Quotation request from Arnav Rangwani <arnavrangwani@gmail.com> titled '=?UTF-8?Q?Inquiry_=E2=80=93_Development_of_AI=2DPowered_Quotation_Auto?=\r\n\t=?UTF-8?Q?mation_System?='. Urgency level assessed as low. Requirements need manual review.",
+        "key_insights": [
+          "Low urgency quotation - can be reviewed in standard workflow",
+          "Email from established business domain",
+          "Quotation needs detailed analysis for requirements extraction"
+        ],
+        "risk_assessment": {
+          "financial_risk": "medium",
+          "timeline_risk": "low",
+          "complexity_risk": "low",
+          "overall_risk": "low"
+        },
+        "recommendations": [
+          "Review company capabilities against listed requirements",
+          "Prepare competitive pricing strategy"
+        ],
+        "action_items": [
+          "Schedule internal review meeting within 48 hours",
+          "Begin requirements analysis and capability assessment",
+          "Send acknowledgment email to requester",
+          "Update CRM/lead tracking system"
+        ],
+        "business_impact": "Standard quotation request with moderate business potential",
+        "competitive_analysis": {
+          "market_position": "Standard business opportunity - analyze competitive landscape",
+          "competitive_advantage": "Assess unique value proposition and capabilities",
+          "price_sensitivity": "medium"
+        },
+        "response_strategy": {
+          "priority": "deferred",
+          "approach": "Standard analysis with longer response timeline",
+          "timeline": "Response within 1-2 weeks"
+        },
+        "confidence_score": 0.9,
+        "processing_method": "gemini",
+        "analyzed_at": "2025-11-12T21:17:22.455333",
+        "email_id": "<CAF+_1Bb+vnBEvV=C3228TncSMbcaiStAmbHMCJUS5wwS5f9jtQ@mail.gmail.com>",
+        "subject": "=?UTF-8?Q?Inquiry_=E2=80=93_Development_of_AI=2DPowered_Quotation_Auto?=\r\n\t=?UTF-8?Q?mation_System?=",
+        "sender": "Arnav Rangwani <arnavrangwani@gmail.com>"
+      },
+      "reply": {
+        "to_email": "arnavrangwani@gmail.com",
+        "subject": "[AI Agent]: Re: =?UTF-8?Q?Inquiry_=E2=80=93_Development_of_AI=2DPowered_Quotation_Auto?=\r\n\t=?UTF-8?Q?mation_System?=",
+        "body": "\nDear Arnav Rangwani,\n\nThank you for your inquiry. We have received your email and will review it promptly.\n\nOur AI system will respond to you within 10 minutes with appropriate information regarding your request.\n\nBest regards,\nKatalystX\nwork.katalystx@gmail.com | +91 9023922467\n\n---\nThis is an automated reply from our AI system.\n",
+        "template_used": "fallback",
+        "urgency_adjusted": false,
+        "generated_at": "2025-11-12T21:17:22.455333",
+        "status": "sent"
+      }
+    }
+  ]
+}

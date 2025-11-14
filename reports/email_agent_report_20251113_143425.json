@@ -1,0 +1,140 @@
+{
+  "session_info": {
+    "timestamp": "2025-11-13T14:34:25.763359",
+    "total_emails": 1,
+    "quotations_detected": 0,
+    "replies_generated": 1,
+    "errors": 0
+  },
+  "emails": [
+    {
+      "email_data": {
+        "subject": "Reg: Meeting for TechX",
+        "sender": "Arnav Rangwani <arnavrangwani@gmail.com>",
+        "sender_email": "arnavrangwani@gmail.com",
+        "date": "Thu, 13 Nov 2025 14:33:38 +0530",
+        "body": "Date: 15/11/2025\r\nTime: 5:30 - 6:30 PM IST\r\nLink:  https://meet.google.com/tiv-dnni-jmb\r\n\n<div dir=\"ltr\"><div>Date: 15/11/2025</div><div>Time: 5:30 - 6:30 PM IST</div><div>Link: \r\n<a href=\"https://meet.google.com/tiv-dnni-jmb\">https://meet.google.com/tiv-dnni-jmb</a>\r\n\r\n</div></div>\r\n",
+        "attachments": [],
+        "message_id": "<CAF+_1BYveWmETr=BFW0NHJXR+9grffF_L4tjNzkN9b21eXPBjA@mail.gmail.com>",
+        "raw_message": "[Email Message Object - Not Serialized]"
+      },
+      "classification": {
+        "primary_classification": "meeting",
+        "all_classifications": {
+          "quotation": {
+            "is_type": false,
+            "confidence": 0.16000000000000003
+          },
+          "enquiry": {
+            "is_type": false,
+            "confidence": 0.16000000000000003
+          },
+          "meeting": {
+            "is_type": true,
+            "confidence": 0.37
+          },
+          "support": {
+            "is_type": false,
+            "confidence": 0.16000000000000003
+          },
+          "complaint": {
+            "is_type": true,
+            "confidence": 0.16000000000000003
+          }
+        },
+        "confidence": 0.37,
+        "is_processable": true
+      },
+      "details": {
+        "email_type": "meeting",
+        "email_data": {
+          "subject": "Reg: Meeting for TechX",
+          "sender": "Arnav Rangwani <arnavrangwani@gmail.com>",
+          "sender_email": "arnavrangwani@gmail.com",
+          "date": "Thu, 13 Nov 2025 14:33:38 +0530",
+          "body": "Date: 15/11/2025\r\nTime: 5:30 - 6:30 PM IST\r\nLink:  https://meet.google.com/tiv-dnni-jmb\r\n\n<div dir=\"ltr\"><div>Date: 15/11/2025</div><div>Time: 5:30 - 6:30 PM IST</div><div>Link: \r\n<a href=\"https://meet.google.com/tiv-dnni-jmb\">https://meet.google.com/tiv-dnni-jmb</a>\r\n\r\n</div></div>\r\n",
+          "attachments": [],
+          "message_id": "<CAF+_1BYveWmETr=BFW0NHJXR+9grffF_L4tjNzkN9b21eXPBjA@mail.gmail.com>",
+          "raw_message": "[Email Message Object - Not Serialized]"
+        },
+        "extracted_info": {},
+        "requirements": [],
+        "deadlines": [],
+        "contact_info": {
+          "sender": "Arnav Rangwani <arnavrangwani@gmail.com>",
+          "phone": "",
+          "company": "Gmail",
+          "department": ""
+        },
+        "urgency_level": "low",
+        "estimated_value": "unknown",
+        "response_required": true,
+        "suggested_actions": [
+          "Confirm availability",
+          "Prepare agenda",
+          "Gather relevant materials",
+          "Send calendar invitation"
+        ],
+        "processing_priority": "medium",
+        "meeting_purpose": "General discussion",
+        "proposed_times": [
+          "5:30 ",
+          "6:30 PM",
+          "5:30 "
+        ],
+        "participants": [
+          "Arnav Rangwani <arnavrangwani@gmail.com>"
+        ],
+        "meeting_type": "general"
+      },
+      "analysis": {
+        "summary": "Quotation request from Arnav Rangwani <arnavrangwani@gmail.com> titled 'Reg: Meeting for TechX'. Urgency level assessed as low. Requirements need manual review.",
+        "key_insights": [
+          "Low urgency quotation - can be reviewed in standard workflow",
+          "Email from established business domain",
+          "Quotation needs detailed analysis for requirements extraction"
+        ],
+        "risk_assessment": {
+          "financial_risk": "medium",
+          "timeline_risk": "low",
+          "complexity_risk": "low",
+          "overall_risk": "low"
+        },
+        "recommendations": [
+          "Review company capabilities against listed requirements",
+          "Prepare competitive pricing strategy"
+        ],
+        "action_items": [
+          "Schedule internal review meeting within 48 hours",
+          "Begin requirements analysis and capability assessment",
+          "Send acknowledgment email to requester",
+          "Update CRM/lead tracking system"
+        ],
+        "business_impact": "Standard quotation request with moderate business potential",
+        "competitive_analysis": {
+          "market_position": "Standard business opportunity - analyze competitive landscape",
+          "competitive_advantage": "Assess unique value proposition and capabilities",
+          "price_sensitivity": "medium"
+        },
+        "response_strategy": {
+          "priority": "deferred",
+          "approach": "Standard analysis with longer response timeline",
+          "timeline": "Response within 1-2 weeks"
+        },
+        "confidence_score": 0.9,
+        "processing_method": "gemini",
+        "analyzed_at": "2025-11-13T14:34:22.278738",
+        "email_id": "<CAF+_1BYveWmETr=BFW0NHJXR+9grffF_L4tjNzkN9b21eXPBjA@mail.gmail.com>",
+        "subject": "Reg: Meeting for TechX",
+        "sender": "Arnav Rangwani <arnavrangwani@gmail.com>"
+      },
+      "reply": {
+        "to_email": "arnavrangwani@gmail.com",
+        "subject": "Re: Reg: Meeting for TechX",
+        "body": "Thank you for your meeting request. We have noted your interest in discussing: General discussion\n\nWe will review your proposed times and get back to you with our availability.\n\nBest regards,\nAI Agent Team",
+        "template_used": "meeting",
+        "status": "sent"
+      }
+    }
+  ]
+}

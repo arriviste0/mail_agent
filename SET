@@ -1,0 +1,213 @@
+# AI Email Agent - Complete Setup Guide
+
+## 🎯 Overview
+A comprehensive AI-powered email management system with:
+- **Automatic Email Classification** (Enquiry, Meeting, Quotation, Support, Complaint)
+- **Intelligent 10-minute AI Replies** with follow-up questions
+- **Real-time Dashboard** with detailed breakdowns and summaries
+- **Backend API Integration** connecting Python ML models to React frontend
+
+## 🚀 Quick Start
+
+### 1. Start the Backend API Server
+```bash
+cd c:/Users/prans/Desktop/Projects/ai_agent
+python api_server.py
+```
+**Expected Output:**
+```
+* Running on all addresses (0.0.0.0)
+* Running on http://127.0.0.1:5000
+* Running on http://[YOUR_IP]:5000
+```
+
+### 2. Start the Frontend
+```bash
+cd frontend
+npm run dev
+```
+**Expected Output:**
+```
+VITE v4.5.14  ready in 412 ms
+
+➜  Local:   http://localhost:3000/
+➜  Network: http://192.168.1.6:3000/
+```
+
+### 3. Access the Dashboard
+Open your browser and go to: **http://localhost:3000**
+
+## 📊 Dashboard Features
+
+### Real-time Email Classification
+- **Live Statistics**: Total emails, AI replies sent, success rate, confidence levels
+- **Email Type Breakdown**: Visual cards showing Quotation, Meeting, Enquiry, Support, Complaint
+- **Interactive Details**: Click any email type to see detailed summaries
+
+### Email Type Specific Summaries
+
+#### 📅 Meeting Emails
+- **Purpose**: Meeting discussion topic
+- **Format**: Virtual/Phone/In-person
+- **Participants**: Listed with email addresses
+- **Time Options**: Available time slots
+- **Meeting Type**: Demo, Consultation, Interview, etc.
+
+#### 💰 Quotation Emails  
+- **Requirements**: Listed bullet points
+- **Priority**: Normal/High/Medium
+- **Budget Range**: Estimated value
+- **Deadlines**: Timeline requirements
+- **Next Steps**: Suggested actions
+
+#### 🔧 Support Emails
+- **Issue Category**: Technical, Billing, Performance
+- **Severity**: High/Medium/Low
+- **Status**: Under Review, Escalated, Resolved
+- **Actions Taken**: Immediate steps
+
+#### ⚠️ Complaint Emails
+- **Category**: Service, Product, Billing
+- **Severity**: High/Medium/Low  
+- **Resolution**: Actions taken
+- **Follow-up**: Timeline and contact
+
+#### 💬 Enquiry Emails
+- **Interest Level**: High/Medium/Low
+- **Topics**: Key areas of interest
+- **Questions**: AI-generated follow-up queries
+
+## 🔧 API Endpoints
+
+### Core Endpoints
+- `GET /api/health` - Health check
+- `GET /api/emails` - Get all processed emails
+- `GET /api/dashboard/stats` - Dashboard statistics
+- `GET /api/emails/<id>` - Get specific email details
+- `GET /api/emails/type/<type>` - Filter by email type
+
+### Processing Endpoint
+- `POST /api/process-email` - Process new email (for testing)
+
+### Sample Data
+The system includes realistic sample emails of each type for demonstration.
+
+## ⚡ AI Features
+
+### 10-Minute Response Times
+- **High Urgency**: 5-7 minutes
+- **Normal**: 8-10 minutes
+- **Complex**: 10 minutes maximum
+
+### Confidence-Based Strategies
+- **High Confidence (≥80%)**: Detailed AI response
+- **Medium Confidence (≥60%)**: AI response + follow-up questions
+- **Low Confidence (≥40%)**: Focus on asking clarifying questions  
+- **Very Low Confidence (<40%)**: Basic acknowledgment
+
+### Intelligent Follow-up Questions
+Generated based on email type:
+- **Meeting**: "What format do you prefer?", "What topics to discuss?"
+- **Quotation**: "What's your budget?", "When do you need it?"
+- **Support**: "What exactly happened?", "When did it start?"
+- **Enquiry**: "What interests you most?", "Timeline for implementation?"
+
+## 🎨 Frontend Technology Stack
+
+- **React 18** with Hooks
+- **Tailwind CSS** for styling
+- **Chart.js** for data visualization
+- **Lucide React** for icons
+- **React Hot Toast** for notifications
+
+## 🔧 Backend Technology Stack
+
+- **Flask** with CORS support
+- **Python 3.11** with type hints
+- **Custom ML Models** for email classification
+- **JSON-based** data storage
+- **REST API** architecture
+
+## 📁 Project Structure
+
+```
+ai_agent/
+├── api_server.py          # Flask API backend
+├── quotation_detector.py  # Email classification ML
+├── reply_generator.py     # AI reply generation
+├── console_reporter.py    # Reporting system
+├── config.py             # Configuration settings
+├── frontend/             # React frontend
+│   ├── src/
+│   │   ├── pages/
+│   │   │   └── Dashboard.jsx  # Main dashboard
+│   │   ├── context/
+│   │   │   └── EmailContext.jsx # State management
+│   │   └── components/
+│   └── package.json
+└── reports/              # Generated reports
+```
+
+## 🧪 Testing
+
+### Test API Endpoints
+```bash
+# Health check
+curl http://localhost:5000/api/health
+
+# Get statistics
+curl http://localhost:5000/api/dashboard/stats
+
+# Get all emails
+curl http://localhost:5000/api/emails
+```
+
+### Test Email Processing
+Use the `/api/process-email` endpoint to test new email classification.
+
+## 🔄 Data Flow
+
+1. **Email Processing**: Python ML models classify emails
+2. **API Layer**: Flask serves processed data to frontend
+3. **Dashboard Display**: React shows real-time statistics and breakdowns
+4. **Interactive Details**: Click email types to see specific summaries
+5. **Automatic Refresh**: Dashboard updates every 30 seconds
+
+## 🎯 Key Achievements
+
+✅ **Real-time Dashboard**: Live email classification statistics
+✅ **10-minute AI Replies**: Automated intelligent responses  
+✅ **Follow-up Questions**: Generated based on email type and confidence
+✅ **Email Type Breakdowns**: Visual cards with clickable details
+✅ **Meeting Email Summaries**: Purpose, format, participants, times
+✅ **Quotation Analysis**: Requirements, budget, timelines, next steps
+✅ **Support Tracking**: Issue categories, priority, resolution status
+✅ **Complaint Handling**: Severity, actions taken, escalation tracking
+
+## 🚨 Troubleshooting
+
+### Backend Issues
+- **Port 5000 in use**: Stop other Flask processes
+- **Module import errors**: Ensure all Python files are in the same directory
+- **CORS errors**: Check Flask-CORS is installed
+
+### Frontend Issues  
+- **Port 3000 in use**: Stop other development servers
+- **API connection errors**: Ensure backend is running on port 5000
+- **Chart.js errors**: Clear node_modules and reinstall
+
+### General Issues
+- **No data showing**: Check browser console for API errors
+- **Slow performance**: Reduce refresh interval in Dashboard.jsx
+- **Missing icons**: Ensure Lucide React is installed
+
+## 🎉 Success!
+
+Your AI Email Agent is now fully operational with:
+- ✅ Complete backend-frontend integration
+- ✅ Real-time email classification dashboard  
+- ✅ Intelligent AI reply generation
+- ✅ Detailed email summaries by type
+- ✅ 10-minute automated response times
+
+Access your dashboard at: **http://localhost:3000**

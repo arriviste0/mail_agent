@@ -1,0 +1,19 @@
+{
+  "session_info": {
+    "timestamp": "2025-11-12T18:06:33.036307",
+    "total_emails": 1,
+    "quotations_detected": 0,
+    "replies_generated": 0,
+    "errors": 0
+  },
+  "emails": [
+    {
+      "email_data": {
+        "subject": "Requirement of AI agent",
+        "sender": "DARK FLAME Gaming <gamingdarkflame916@gmail.com>",
+        "sender_email": "gamingdarkflame916@gmail.com",
+        "date": "Wed, 12 Nov 2025 18:05:44 +0530",
+        "body": "I need an agent to generate invoice for my business\r\n\n<div dir=\"auto\">I need an agent to generate invoice for my business </div>\r\n",
+        "attachments": [],
+        "message_id": "<CAHQPXyLYNcUeOAKpM329ogHguZ9zAnqLzGNzG+bLtm1HzzXs6w@mail.gmail.com>",
+        "raw_message": 

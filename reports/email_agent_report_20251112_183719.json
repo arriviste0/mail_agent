@@ -1,0 +1,56 @@
+{
+  "session_info": {
+    "timestamp": "2025-11-12T18:37:19.552142",
+    "total_emails": 1,
+    "quotations_detected": 0,
+    "replies_generated": 0,
+    "errors": 0
+  },
+  "emails": [
+    {
+      "email_data": {
+        "subject": "Quotation",
+        "sender": "DARK FLAME Gaming <gamingdarkflame916@gmail.com>",
+        "sender_email": "gamingdarkflame916@gmail.com",
+        "date": "Wed, 12 Nov 2025 18:11:56 +0530",
+        "body": "**Subject:** Request for Quotation – Steel Channel Crates for Profile\r\nPacking\r\n\r\n**Body:**\r\nDear Team,\r\n\r\nPlease provide your best quotation for the following requirement:\r\n\r\n| Item Description      | Length (mm) | Width (mm) | Height (mm) | Quantity\r\n(pcs) | Material   | Thickness (mm) | Finish        |\r\n| --------------------- | ----------- | ---------- | ----------- |\r\n-------------- | ---------- | -------------- | ------------- |\r\n| Steel C-Channel Crate | 2400        | 750        | 800         | 10\r\n       | Mild Steel | 2.0            | Painted       |\r\n| Angle Frame Crate     | 1800        | 750        | 700         | 8\r\n      | Mild Steel | 2.5            | Powder Coated |\r\n\r\n**Delivery Address:**\r\nPlot No. 14, GIDC Estate, Bhuj – Kutch, Gujarat\r\n\r\n**Delivery Required By:** 25 November 2025\r\n\r\n**Additional Notes:**\r\n\r\n* Include packing and freight cost separately.\r\n* Mention approximate delivery time and GST.\r\n* Please attach drawing and costing sheet if available.\r\n\r\nRegards,\r\n**Ravi Patel**\r\nPurchase Executive – XYZ Fabricators Pvt. Ltd.\r\n📞 +91 98765 43210\r\n✉️ [ravi.patel@xyzfab.com](mailto:ravi.patel@xyzfab.com)\r\n\n<div dir=\"auto\"><div dir=\"auto\">**Subject:** Request for Quotation – Steel Channel Crates for Profile Packing</div><div dir=\"auto\"><br></div><div dir=\"auto\">**Body:**</div><div dir=\"auto\">Dear Team,</div><div dir=\"auto\"><br></div><div dir=\"auto\">Please provide your best quotation for the following requirement:</div><div dir=\"auto\"><br></div><div dir=\"auto\">| Item Description      | Length (mm) | Width (mm) | Height (mm) | Quantity (pcs) | Material   | Thickness (mm) | Finish        |</div><div dir=\"auto\">| --------------------- | ----------- | ---------- | ----------- | -------------- | ---------- | -------------- | ------------- |</div><div dir=\"auto\">| Steel C-Channel Crate | 2400        | 750        | 800         | 10             | Mild Steel | 2.0            | Painted       |</div><div dir=\"auto\">| Angle Frame Crate     | 1800        | 750        | 700         | 8              | Mild Steel | 2.5            | Powder Coated |</div><div dir=\"auto\"><br></div><div dir=\"auto\">**Delivery Address:**</div><div dir=\"auto\">Plot No. 14, GIDC Estate, Bhuj – Kutch, Gujarat</div><div dir=\"auto\"><br></div><div dir=\"auto\">**Delivery Required By:** 25 November 2025</div><div dir=\"auto\"><br></div><div dir=\"auto\">**Additional Notes:**</div><div dir=\"auto\"><br></div><div dir=\"auto\">* Include packing and freight cost separately.</div><div dir=\"auto\">* Mention approximate delivery time and GST.</div><div dir=\"auto\">* Please attach drawing and costing sheet if available.</div><div dir=\"auto\"><br></div><div dir=\"auto\">Regards,</div><div dir=\"auto\">**Ravi Patel**</div><div dir=\"auto\">Purchase Executive – XYZ Fabricators Pvt. Ltd.</div><div dir=\"auto\">📞 +91 98765 43210</div><div dir=\"auto\">✉️ [<a href=\"mailto:ravi.patel@xyzfab.com\">ravi.patel@xyzfab.com</a>](mailto:<a href=\"mailto:ravi.patel@xyzfab.com\">ravi.patel@xyzfab.com</a>)</div></div>\r\n",
+        "attachments": [
+          {
+            "filename": "Design.pdf",
+            "content_type": "application/pdf",
+            "size": 116842
+          }
+        ],
+        "message_id": "<CAHQPXyLdxb8pok_WURwnUAELCR24j_bz8c79cp0O1H-h5Y4MwQ@mail.gmail.com>",
+        "raw_message": "[Email Message Object - Not Serialized]"
+      },
+      "classification": {
+        "primary_classification": "quotation",
+        "all_classifications": {
+          "quotation": {
+            "is_type": false,
+            "confidence": 0.46
+          },
+          "enquiry": {
+            "is_type": false,
+            "confidence": 0.08
+          },
+          "meeting": {
+            "is_type": false,
+            "confidence": 0.11
+          },
+          "support": {
+            "is_type": false,
+            "confidence": 0.08
+          },
+          "complaint": {
+            "is_type": false,
+            "confidence": 0.08
+          }
+        },
+        "confidence": 0.46,
+        "is_processable": false
+      }
+    }
+  ]
+}

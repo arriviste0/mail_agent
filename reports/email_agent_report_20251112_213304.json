@@ -1,0 +1,140 @@
+{
+  "session_info": {
+    "timestamp": "2025-11-12T21:33:04.162621",
+    "total_emails": 1,
+    "quotations_detected": 0,
+    "replies_generated": 1,
+    "errors": 0
+  },
+  "emails": [
+    {
+      "email_data": {
+        "subject": "Google Meet Invitation",
+        "sender": "Parth Limbani <parthlimbani19@gmail.com>",
+        "sender_email": "parthlimbani19@gmail.com",
+        "date": "Wed, 12 Nov 2025 21:28:58 +0530",
+        "body": "I hope this email finds you well.\r\n\r\nI'd like to schedule a quick Google Meet to discuss the project updates\r\n\r\nWould *tomorrow, at 11:00 AM* work for you?\r\n\r\nPlease let me know if this time is convenient. If not, please suggest a few\r\nother times that might fit your schedule.\r\n\r\nLooking forward to connecting!\r\n\r\nBest regards,\r\n\r\nParth\r\n\n<div dir=\"ltr\"><p>I hope this email finds you well.</p><p>I&#39;d like to schedule a quick Google Meet to discuss the project updates<br><br>Would <b>tomorrow, at 11:00 AM</b> work for you?</p><p>Please let me know if this time is convenient. If not, please suggest a few other times that might fit your schedule.</p><p>Looking forward to connecting!</p><p>Best regards,</p><p>Parth</p></div>\r\n",
+        "attachments": [],
+        "message_id": "<CAHvwydOuvXWuWoDVWkxF9_NHYfwVxEn67nfhQuvBD6rzRkq21w@mail.gmail.com>",
+        "raw_message": "[Email Message Object - Not Serialized]"
+      },
+      "classification": {
+        "primary_classification": "meeting",
+        "all_classifications": {
+          "quotation": {
+            "is_type": false,
+            "confidence": 0.26
+          },
+          "enquiry": {
+            "is_type": true,
+            "confidence": 0.42000000000000004
+          },
+          "meeting": {
+            "is_type": true,
+            "confidence": 0.44000000000000006
+          },
+          "support": {
+            "is_type": true,
+            "confidence": 0.26
+          },
+          "complaint": {
+            "is_type": true,
+            "confidence": 0.26
+          }
+        },
+        "confidence": 0.44000000000000006,
+        "is_processable": true
+      },
+      "details": {
+        "email_type": "meeting",
+        "email_data": {
+          "subject": "Google Meet Invitation",
+          "sender": "Parth Limbani <parthlimbani19@gmail.com>",
+          "sender_email": "parthlimbani19@gmail.com",
+          "date": "Wed, 12 Nov 2025 21:28:58 +0530",
+          "body": "I hope this email finds you well.\r\n\r\nI'd like to schedule a quick Google Meet to discuss the project updates\r\n\r\nWould *tomorrow, at 11:00 AM* work for you?\r\n\r\nPlease let me know if this time is convenient. If not, please suggest a few\r\nother times that might fit your schedule.\r\n\r\nLooking forward to connecting!\r\n\r\nBest regards,\r\n\r\nParth\r\n\n<div dir=\"ltr\"><p>I hope this email finds you well.</p><p>I&#39;d like to schedule a quick Google Meet to discuss the project updates<br><br>Would <b>tomorrow, at 11:00 AM</b> work for you?</p><p>Please let me know if this time is convenient. If not, please suggest a few other times that might fit your schedule.</p><p>Looking forward to connecting!</p><p>Best regards,</p><p>Parth</p></div>\r\n",
+          "attachments": [],
+          "message_id": "<CAHvwydOuvXWuWoDVWkxF9_NHYfwVxEn67nfhQuvBD6rzRkq21w@mail.gmail.com>",
+          "raw_message": "[Email Message Object - Not Serialized]"
+        },
+        "extracted_info": {},
+        "requirements": [],
+        "deadlines": [],
+        "contact_info": {
+          "sender": "Parth Limbani <parthlimbani19@gmail.com>",
+          "phone": "",
+          "company": "Gmail",
+          "department": ""
+        },
+        "urgency_level": "low",
+        "estimated_value": "unknown",
+        "response_required": true,
+        "suggested_actions": [
+          "Confirm availability",
+          "Prepare agenda",
+          "Gather relevant materials",
+          "Send calendar invitation"
+        ],
+        "processing_priority": "medium",
+        "meeting_purpose": "the project updates",
+        "proposed_times": [
+          "11:00 AM",
+          "11:00 AM",
+          "tomorrow"
+        ],
+        "participants": [
+          "Parth Limbani <parthlimbani19@gmail.com>"
+        ],
+        "meeting_type": "general"
+      },
+      "analysis": {
+        "summary": "Quotation request from Parth Limbani <parthlimbani19@gmail.com> titled 'Google Meet Invitation'. Urgency level assessed as low. Requirements need manual review.",
+        "key_insights": [
+          "Low urgency quotation - can be reviewed in standard workflow",
+          "Email from established business domain",
+          "Quotation needs detailed analysis for requirements extraction"
+        ],
+        "risk_assessment": {
+          "financial_risk": "medium",
+          "timeline_risk": "low",
+          "complexity_risk": "low",
+          "overall_risk": "low"
+        },
+        "recommendations": [
+          "Review company capabilities against listed requirements",
+          "Prepare competitive pricing strategy"
+        ],
+        "action_items": [
+          "Schedule internal review meeting within 48 hours",
+          "Begin requirements analysis and capability assessment",
+          "Send acknowledgment email to requester",
+          "Update CRM/lead tracking system"
+        ],
+        "business_impact": "Standard quotation request with moderate business potential",
+        "competitive_analysis": {
+          "market_position": "Standard business opportunity - analyze competitive landscape",
+          "competitive_advantage": "Assess unique value proposition and capabilities",
+          "price_sensitivity": "medium"
+        },
+        "response_strategy": {
+          "priority": "deferred",
+          "approach": "Standard analysis with longer response timeline",
+          "timeline": "Response within 1-2 weeks"
+        },
+        "confidence_score": 0.9,
+        "processing_method": "gemini",
+        "analyzed_at": "2025-11-12T21:33:00.609255",
+        "email_id": "<CAHvwydOuvXWuWoDVWkxF9_NHYfwVxEn67nfhQuvBD6rzRkq21w@mail.gmail.com>",
+        "subject": "Google Meet Invitation",
+        "sender": "Parth Limbani <parthlimbani19@gmail.com>"
+      },
+      "reply": {
+        "to_email": "parthlimbani19@gmail.com",
+        "subject": "Re: Google Meet Invitation",
+        "body": "Thank you for your meeting request. We have noted your interest in discussing: the project updates\n\nWe will review your proposed times and get back to you with our availability.\n\nBest regards,\nAI Agent Team",
+        "template_used": "meeting",
+        "status": "sent"
+      }
+    }
+  ]
+}

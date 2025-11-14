@@ -1,0 +1,232 @@
+2025-11-12 11:41:49,752 - ai_analyzer - INFO - Using rule-based analysis (No AI providers available)
+2025-11-12 11:41:49,752 - __main__ - INFO - AI Email Agent initialized
+2025-11-12 11:41:49,752 - __main__ - INFO - Starting AI Email Agent...
+2025-11-12 11:41:49,752 - email_connector - INFO - Connecting to IMAP server: imap.gmail.com:993
+2025-11-12 11:41:52,040 - email_connector - INFO - IMAP connection established successfully
+2025-11-12 11:41:52,040 - __main__ - INFO - Starting main processing loop
+2025-11-12 11:42:07,178 - email_connector - INFO - Retrieved 12 unread emails via IMAP
+2025-11-12 11:42:07,196 - quotation_detector - INFO - Quotation detection: score=0.06, is_quotation=False
+2025-11-12 11:42:07,201 - quotation_detector - INFO - Quotation detection: score=0.33, is_quotation=False
+2025-11-12 11:42:07,209 - quotation_detector - INFO - Quotation detection: score=0.09, is_quotation=False
+2025-11-12 11:42:07,209 - quotation_detector - INFO - Quotation detection: score=0.12, is_quotation=False
+2025-11-12 11:42:07,218 - quotation_detector - INFO - Quotation detection: score=0.04, is_quotation=False
+2025-11-12 11:42:07,226 - quotation_detector - INFO - Quotation detection: score=0.06, is_quotation=False
+2025-11-12 11:42:07,226 - quotation_detector - INFO - Quotation detection: score=0.06, is_quotation=False
+2025-11-12 11:42:07,236 - quotation_detector - INFO - Quotation detection: score=0.04, is_quotation=False
+2025-11-12 11:42:07,244 - quotation_detector - INFO - Quotation detection: score=0.03, is_quotation=False
+2025-11-12 11:42:07,250 - quotation_detector - INFO - Quotation detection: score=0.15, is_quotation=False
+2025-11-12 11:42:07,251 - quotation_detector - INFO - Quotation detection: score=0.04, is_quotation=False
+2025-11-12 11:42:07,251 - quotation_detector - INFO - Quotation detection: score=0.09, is_quotation=False
+2025-11-12 11:42:07,276 - console_reporter - ERROR - Error in : Failed to export report: Object of type Message is not JSON serializable
+2025-11-12 11:42:51,213 - __main__ - INFO - Received signal 2, shutting down gracefully...
+2025-11-12 11:42:51,308 - __main__ - INFO - Cleaning up resources...
+2025-11-12 11:42:51,711 - __main__ - INFO - Received signal 2, shutting down gracefully...
+2025-11-12 11:42:51,718 - email_connector - INFO - Email connection closed
+2025-11-12 11:42:51,742 - __main__ - INFO - AI Email Agent shutdown complete
+2025-11-12 11:57:28,699 - ai_analyzer - INFO - Using rule-based analysis (No AI providers available)
+2025-11-12 11:57:28,699 - __main__ - INFO - AI Email Agent initialized
+2025-11-12 11:57:28,699 - __main__ - INFO - Starting AI Email Agent...
+2025-11-12 11:57:28,699 - email_connector - INFO - Connecting to IMAP server: imap.gmail.com:993
+2025-11-12 11:57:30,120 - email_connector - INFO - IMAP connection established successfully
+2025-11-12 11:57:30,120 - __main__ - INFO - Starting main processing loop
+2025-11-12 11:57:31,152 - email_connector - INFO - Retrieved 0 unread emails via IMAP
+2025-11-12 14:46:01,618 - email_connector - ERROR - IMAP email retrieval failed: socket error: EOF occurred in violation of protocol (_ssl.c:2427)
+2025-11-12 15:37:57,325 - email_connector - ERROR - IMAP email retrieval failed: socket error: EOF occurred in violation of protocol (_ssl.c:2427)
+2025-11-12 17:33:55,568 - email_connector - ERROR - IMAP email retrieval failed: socket error: EOF occurred in violation of protocol (_ssl.c:2427)
+2025-11-12 18:03:56,384 - email_connector - ERROR - IMAP email retrieval failed: socket error: EOF occurred in violation of protocol (_ssl.c:2427)
+2025-11-12 18:06:25,733 - __main__ - INFO - Received signal 2, shutting down gracefully...
+2025-11-12 18:06:26,252 - __main__ - INFO - Received signal 2, shutting down gracefully...
+2025-11-12 18:06:26,488 - __main__ - INFO - Cleaning up resources...
+2025-11-12 18:06:26,507 - email_connector - ERROR - Error disconnecting: socket error: [SSL: BAD_LENGTH] bad length (_ssl.c:2427)
+2025-11-12 18:06:26,508 - __main__ - INFO - AI Email Agent shutdown complete
+2025-11-12 18:06:29,753 - ai_analyzer - INFO - Using rule-based analysis (No AI providers available)
+2025-11-12 18:06:29,754 - __main__ - INFO - AI Email Agent initialized
+2025-11-12 18:06:29,754 - __main__ - INFO - Starting AI Email Agent...
+2025-11-12 18:06:29,757 - email_connector - INFO - Connecting to IMAP server: imap.gmail.com:993
+2025-11-12 18:06:31,050 - email_connector - INFO - IMAP connection established successfully
+2025-11-12 18:06:31,051 - __main__ - INFO - Starting main processing loop
+2025-11-12 18:06:33,029 - email_connector - INFO - Retrieved 1 unread emails via IMAP
+2025-11-12 18:06:33,031 - quotation_detector - INFO - Quotation detection: score=0.03, is_quotation=False
+2025-11-12 18:06:33,037 - console_reporter - ERROR - Error in : Failed to export report: Object of type Message is not JSON serializable
+2025-11-12 18:13:43,590 - __main__ - INFO - Received signal 2, shutting down gracefully...
+2025-11-12 18:13:43,844 - __main__ - INFO - Received signal 2, shutting down gracefully...
+2025-11-12 18:13:44,037 - __main__ - INFO - Received signal 2, shutting down gracefully...
+2025-11-12 18:13:44,206 - __main__ - INFO - Cleaning up resources...
+2025-11-12 18:13:44,599 - email_connector - INFO - Email connection closed
+2025-11-12 18:13:44,604 - __main__ - INFO - AI Email Agent shutdown complete
+2025-11-12 18:13:46,960 - ai_analyzer - INFO - Using rule-based analysis (No AI providers available)
+2025-11-12 18:13:46,961 - __main__ - INFO - AI Email Agent initialized
+2025-11-12 18:13:46,961 - __main__ - INFO - Starting AI Email Agent...
+2025-11-12 18:13:46,963 - email_connector - INFO - Connecting to IMAP server: imap.gmail.com:993
+2025-11-12 18:13:48,340 - email_connector - INFO - IMAP connection established successfully
+2025-11-12 18:13:48,340 - __main__ - INFO - Starting main processing loop
+2025-11-12 18:13:50,562 - email_connector - INFO - Retrieved 1 unread emails via IMAP
+2025-11-12 18:13:50,564 - __main__ - ERROR - Error processing single email: 'AIEmailAgent' object has no attribute 'quotation_detector'
+2025-11-12 18:13:50,564 - console_reporter - ERROR - Error in Single email processing: 'AIEmailAgent' object has no attribute 'quotation_detector'
+2025-11-12 18:14:17,100 - __main__ - INFO - Received signal 2, shutting down gracefully...
+2025-11-12 18:14:17,451 - __main__ - INFO - Received signal 2, shutting down gracefully...
+2025-11-12 18:14:17,574 - __main__ - INFO - Cleaning up resources...
+2025-11-12 18:14:17,976 - __main__ - INFO - Received signal 2, shutting down gracefully...
+2025-11-12 18:14:17,976 - email_connector - INFO - Email connection closed
+2025-11-12 18:14:17,977 - __main__ - INFO - AI Email Agent shutdown complete
+2025-11-12 18:37:15,187 - ai_analyzer - INFO - Using rule-based analysis (No AI providers available)
+2025-11-12 18:37:15,188 - __main__ - INFO - AI Email Agent initialized
+2025-11-12 18:37:15,188 - __main__ - INFO - Starting AI Email Agent...
+2025-11-12 18:37:15,191 - email_connector - INFO - Connecting to IMAP server: imap.gmail.com:993
+2025-11-12 18:37:17,317 - email_connector - INFO - IMAP connection established successfully
+2025-11-12 18:37:17,317 - __main__ - INFO - Starting main processing loop
+2025-11-12 18:37:19,544 - email_connector - INFO - Retrieved 1 unread emails via IMAP
+2025-11-12 18:37:19,547 - quotation_detector - INFO - Email classified as: quotation (confidence: 0.46)
+2025-11-12 18:37:37,899 - __main__ - INFO - Received signal 2, shutting down gracefully...
+2025-11-12 18:37:38,123 - __main__ - INFO - Received signal 2, shutting down gracefully...
+2025-11-12 18:37:38,292 - __main__ - INFO - Received signal 2, shutting down gracefully...
+2025-11-12 18:37:38,561 - __main__ - INFO - Cleaning up resources...
+2025-11-12 18:37:38,958 - email_connector - INFO - Email connection closed
+2025-11-12 18:37:38,962 - __main__ - INFO - AI Email Agent shutdown complete
+2025-11-12 18:47:36,098 - ai_analyzer - INFO - Using rule-based analysis (No AI providers available)
+2025-11-12 18:47:36,100 - __main__ - INFO - AI Email Agent initialized
+2025-11-12 18:47:36,100 - __main__ - INFO - Starting AI Email Agent...
+2025-11-12 18:47:36,103 - email_connector - INFO - Connecting to IMAP server: imap.gmail.com:993
+2025-11-12 18:47:37,576 - email_connector - INFO - IMAP connection established successfully
+2025-11-12 18:47:37,576 - __main__ - INFO - Starting main processing loop
+2025-11-12 18:47:39,893 - email_connector - INFO - Retrieved 1 unread emails via IMAP
+2025-11-12 18:47:39,897 - quotation_detector - INFO - Email classified as: quotation (confidence: 0.46)
+2025-11-12 18:56:27,848 - __main__ - INFO - Received signal 2, shutting down gracefully...
+2025-11-12 18:56:28,073 - __main__ - INFO - Received signal 2, shutting down gracefully...
+2025-11-12 18:56:28,119 - __main__ - INFO - Cleaning up resources...
+2025-11-12 18:56:28,520 - email_connector - INFO - Email connection closed
+2025-11-12 18:56:28,525 - __main__ - INFO - AI Email Agent shutdown complete
+2025-11-12 18:56:34,012 - ai_analyzer - INFO - Gemini integration enabled
+2025-11-12 18:56:34,012 - __main__ - INFO - AI Email Agent initialized
+2025-11-12 18:56:34,013 - __main__ - INFO - Starting AI Email Agent...
+2025-11-12 18:56:34,016 - email_connector - INFO - Connecting to IMAP server: imap.gmail.com:993
+2025-11-12 18:56:35,197 - email_connector - INFO - IMAP connection established successfully
+2025-11-12 18:56:35,198 - __main__ - INFO - Starting main processing loop
+2025-11-12 18:56:36,032 - email_connector - INFO - Retrieved 0 unread emails via IMAP
+2025-11-12 18:56:40,271 - __main__ - INFO - Received signal 2, shutting down gracefully...
+2025-11-12 18:56:40,522 - __main__ - INFO - Received signal 2, shutting down gracefully...
+2025-11-12 18:56:41,036 - __main__ - INFO - Cleaning up resources...
+2025-11-12 18:56:41,627 - email_connector - INFO - Email connection closed
+2025-11-12 18:56:41,627 - __main__ - INFO - AI Email Agent shutdown complete
+2025-11-12 18:57:09,451 - ai_analyzer - INFO - Gemini integration enabled
+2025-11-12 18:57:09,452 - __main__ - INFO - AI Email Agent initialized
+2025-11-12 18:57:09,453 - __main__ - INFO - Starting AI Email Agent...
+2025-11-12 18:57:09,456 - email_connector - INFO - Connecting to IMAP server: imap.gmail.com:993
+2025-11-12 18:57:10,882 - email_connector - INFO - IMAP connection established successfully
+2025-11-12 18:57:10,883 - __main__ - INFO - Starting main processing loop
+2025-11-12 18:57:16,214 - email_connector - INFO - Retrieved 4 unread emails via IMAP
+2025-11-12 18:57:16,216 - quotation_detector - INFO - Email classified as: unknown (confidence: 0.00)
+2025-11-12 18:57:16,218 - quotation_detector - INFO - Email classified as: quotation (confidence: 0.15)
+2025-11-12 18:57:16,219 - quotation_detector - INFO - Email classified as: enquiry (confidence: 0.11)
+2025-11-12 18:57:16,220 - quotation_detector - INFO - Email classified as: quotation (confidence: 0.46)
+2025-11-12 19:23:40,958 - __main__ - INFO - Received signal 2, shutting down gracefully...
+2025-11-12 19:23:41,784 - __main__ - INFO - Cleaning up resources...
+2025-11-12 19:23:42,201 - __main__ - INFO - Received signal 2, shutting down gracefully...
+2025-11-12 19:23:42,204 - email_connector - INFO - Email connection closed
+2025-11-12 19:23:42,218 - __main__ - INFO - AI Email Agent shutdown complete
+2025-11-12 19:23:53,862 - ai_analyzer - INFO - Gemini integration enabled
+2025-11-12 19:23:53,863 - __main__ - INFO - AI Email Agent initialized
+2025-11-12 19:23:53,863 - __main__ - INFO - Starting AI Email Agent...
+2025-11-12 19:23:53,866 - email_connector - INFO - Connecting to IMAP server: imap.gmail.com:993
+2025-11-12 19:23:55,072 - email_connector - INFO - IMAP connection established successfully
+2025-11-12 19:23:55,073 - __main__ - INFO - Starting main processing loop
+2025-11-12 19:23:58,303 - email_connector - INFO - Retrieved 2 unread emails via IMAP
+2025-11-12 19:23:58,304 - quotation_detector - INFO - Email classified as: enquiry (confidence: 0.31)
+2025-11-12 19:23:58,758 - ai_analyzer - ERROR - Gemini analysis failed: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-12 19:23:58,759 - email_connector - INFO - Sending email to: gamingdarkflame916@gmail.com
+2025-11-12 19:24:02,764 - email_connector - INFO - Email sent successfully
+2025-11-12 19:24:02,768 - quotation_detector - INFO - Email classified as: quotation (confidence: 0.82)
+2025-11-12 19:24:02,866 - ai_analyzer - ERROR - Gemini analysis failed: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-12 19:24:02,866 - email_connector - INFO - Sending email to: gamingdarkflame916@gmail.com
+2025-11-12 19:24:06,362 - email_connector - INFO - Email sent successfully
+2025-11-12 19:54:09,843 - email_connector - ERROR - IMAP email retrieval failed: socket error: EOF occurred in violation of protocol (_ssl.c:2427)
+2025-11-12 20:24:10,093 - email_connector - ERROR - IMAP email retrieval failed: socket error: EOF occurred in violation of protocol (_ssl.c:2427)
+2025-11-12 20:54:10,375 - email_connector - ERROR - IMAP email retrieval failed: socket error: EOF occurred in violation of protocol (_ssl.c:2427)
+2025-11-12 21:16:26,923 - __main__ - INFO - Received signal 2, shutting down gracefully...
+2025-11-12 21:16:27,403 - __main__ - INFO - Cleaning up resources...
+2025-11-12 21:16:27,403 - email_connector - ERROR - Error disconnecting: socket error: [SSL: BAD_LENGTH] bad length (_ssl.c:2427)
+2025-11-12 21:16:27,428 - __main__ - INFO - AI Email Agent shutdown complete
+2025-11-12 21:17:18,749 - ai_analyzer - INFO - Gemini integration enabled
+2025-11-12 21:17:18,751 - __main__ - INFO - AI Email Agent initialized
+2025-11-12 21:17:18,751 - __main__ - INFO - Starting AI Email Agent...
+2025-11-12 21:17:18,751 - email_connector - INFO - Connecting to IMAP server: imap.gmail.com:993
+2025-11-12 21:17:19,997 - email_connector - INFO - IMAP connection established successfully
+2025-11-12 21:17:19,999 - __main__ - INFO - Starting main processing loop
+2025-11-12 21:17:22,005 - email_connector - INFO - Retrieved 1 unread emails via IMAP
+2025-11-12 21:17:22,005 - quotation_detector - INFO - Email classified as: quotation (confidence: 0.81)
+2025-11-12 21:17:22,452 - ai_analyzer - ERROR - Gemini analysis failed: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-12 21:17:22,455 - email_connector - INFO - Sending email to: arnavrangwani@gmail.com
+2025-11-12 21:17:26,391 - email_connector - INFO - Email sent successfully
+2025-11-12 21:32:49,528 - __main__ - INFO - Received signal 2, shutting down gracefully...
+2025-11-12 21:32:50,073 - __main__ - INFO - Cleaning up resources...
+2025-11-12 21:32:50,503 - email_connector - INFO - Email connection closed
+2025-11-12 21:32:50,517 - __main__ - INFO - AI Email Agent shutdown complete
+2025-11-12 21:32:55,994 - ai_analyzer - INFO - Gemini integration enabled
+2025-11-12 21:32:55,995 - __main__ - INFO - AI Email Agent initialized
+2025-11-12 21:32:55,995 - __main__ - INFO - Starting AI Email Agent...
+2025-11-12 21:32:55,998 - email_connector - INFO - Connecting to IMAP server: imap.gmail.com:993
+2025-11-12 21:32:58,158 - email_connector - INFO - IMAP connection established successfully
+2025-11-12 21:32:58,158 - __main__ - INFO - Starting main processing loop
+2025-11-12 21:33:00,233 - email_connector - INFO - Retrieved 1 unread emails via IMAP
+2025-11-12 21:33:00,234 - quotation_detector - INFO - Email classified as: meeting (confidence: 0.44)
+2025-11-12 21:33:00,609 - ai_analyzer - ERROR - Gemini analysis failed: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-12 21:33:00,610 - email_connector - INFO - Sending email to: parthlimbani19@gmail.com
+2025-11-12 21:33:04,152 - email_connector - INFO - Email sent successfully
+2025-11-12 22:02:58,808 - email_connector - INFO - Retrieved 0 unread emails via IMAP
+2025-11-12 22:32:58,797 - email_connector - ERROR - IMAP email retrieval failed: command: SELECT => socket error: EOF
+2025-11-12 23:02:58,453 - email_connector - ERROR - IMAP email retrieval failed: socket error: EOF occurred in violation of protocol (_ssl.c:2427)
+2025-11-12 23:11:21,165 - __main__ - INFO - Received signal 2, shutting down gracefully...
+2025-11-12 23:11:21,627 - __main__ - INFO - Cleaning up resources...
+2025-11-12 23:11:21,629 - email_connector - ERROR - Error disconnecting: socket error: EOF occurred in violation of protocol (_ssl.c:2427)
+2025-11-12 23:11:21,643 - __main__ - INFO - AI Email Agent shutdown complete
+2025-11-13 14:07:41,406 - ai_analyzer - INFO - Gemini integration enabled
+2025-11-13 14:07:41,411 - __main__ - INFO - AI Email Agent initialized
+2025-11-13 14:07:41,411 - __main__ - INFO - Starting AI Email Agent...
+2025-11-13 14:07:41,411 - email_connector - INFO - Connecting to IMAP server: imap.gmail.com:993
+2025-11-13 14:07:41,439 - email_connector - ERROR - IMAP connection failed: [Errno 11001] getaddrinfo failed
+2025-11-13 14:07:41,439 - __main__ - ERROR - Failed to connect to email server
+2025-11-13 14:07:41,439 - __main__ - INFO - Cleaning up resources...
+2025-11-13 14:07:41,439 - __main__ - INFO - AI Email Agent shutdown complete
+2025-11-13 14:08:07,932 - ai_analyzer - INFO - Gemini integration enabled
+2025-11-13 14:08:07,932 - __main__ - INFO - AI Email Agent initialized
+2025-11-13 14:08:07,932 - __main__ - INFO - Starting AI Email Agent...
+2025-11-13 14:08:07,932 - email_connector - INFO - Connecting to IMAP server: imap.gmail.com:993
+2025-11-13 14:08:07,940 - email_connector - ERROR - IMAP connection failed: [Errno 11001] getaddrinfo failed
+2025-11-13 14:08:07,940 - __main__ - ERROR - Failed to connect to email server
+2025-11-13 14:08:07,940 - __main__ - INFO - Cleaning up resources...
+2025-11-13 14:08:07,940 - __main__ - INFO - AI Email Agent shutdown complete
+2025-11-13 14:29:18,625 - ai_analyzer - INFO - Gemini integration enabled
+2025-11-13 14:29:18,625 - __main__ - INFO - AI Email Agent initialized
+2025-11-13 14:29:18,625 - __main__ - INFO - Starting AI Email Agent...
+2025-11-13 14:29:18,629 - email_connector - INFO - Connecting to IMAP server: imap.gmail.com:993
+2025-11-13 14:29:20,235 - email_connector - INFO - IMAP connection established successfully
+2025-11-13 14:29:20,235 - __main__ - INFO - Starting main processing loop
+2025-11-13 14:29:21,088 - email_connector - INFO - Retrieved 0 unread emails via IMAP
+2025-11-13 14:34:15,076 - __main__ - INFO - Received signal 2, shutting down gracefully...
+2025-11-13 14:34:15,291 - __main__ - INFO - Received signal 2, shutting down gracefully...
+2025-11-13 14:34:15,299 - __main__ - INFO - Cleaning up resources...
+2025-11-13 14:34:15,710 - email_connector - INFO - Email connection closed
+2025-11-13 14:34:15,712 - __main__ - INFO - AI Email Agent shutdown complete
+2025-11-13 14:34:17,739 - ai_analyzer - INFO - Gemini integration enabled
+2025-11-13 14:34:17,739 - __main__ - INFO - AI Email Agent initialized
+2025-11-13 14:34:17,739 - __main__ - INFO - Starting AI Email Agent...
+2025-11-13 14:34:17,743 - email_connector - INFO - Connecting to IMAP server: imap.gmail.com:993
+2025-11-13 14:34:19,775 - email_connector - INFO - IMAP connection established successfully
+2025-11-13 14:34:19,775 - __main__ - INFO - Starting main processing loop
+2025-11-13 14:34:21,756 - email_connector - INFO - Retrieved 1 unread emails via IMAP
+2025-11-13 14:34:21,756 - quotation_detector - INFO - Email classified as: meeting (confidence: 0.37)
+2025-11-13 14:34:22,270 - ai_analyzer - ERROR - Gemini analysis failed: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-13 14:34:22,278 - email_connector - INFO - Sending email to: arnavrangwani@gmail.com
+2025-11-13 14:34:25,743 - email_connector - INFO - Email sent successfully
+2025-11-13 18:42:28,905 - __main__ - INFO - Received signal 2, shutting down gracefully...
+2025-11-13 18:42:29,126 - __main__ - INFO - Received signal 2, shutting down gracefully...
+2025-11-13 18:42:29,225 - __main__ - INFO - Cleaning up resources...
+2025-11-13 18:42:29,228 - email_connector - ERROR - Error disconnecting: socket error: EOF occurred in violation of protocol (_ssl.c:2427)
+2025-11-13 18:42:29,232 - __main__ - INFO - AI Email Agent shutdown complete
+2025-11-13 18:45:34,833 - ai_analyzer - INFO - Gemini integration enabled
+2025-11-13 18:45:34,834 - __main__ - INFO - AI Email Agent initialized
+2025-11-13 18:45:34,835 - __main__ - INFO - Starting AI Email Agent...
+2025-11-13 18:45:34,838 - email_connector - INFO - Connecting to IMAP server: imap.gmail.com:993
+2025-11-13 18:45:36,112 - email_connector - INFO - IMAP connection established successfully
+2025-11-13 18:45:36,112 - __main__ - INFO - Starting main processing loop
+2025-11-13 18:45:36,991 - email_connector - INFO - Retrieved 0 unread emails via IMAP
